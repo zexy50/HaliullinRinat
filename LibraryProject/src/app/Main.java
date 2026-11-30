@@ -57,7 +57,6 @@ public class Main {
         // book.assignInventoryNumber("B-010"); // package-private
         // book.moveToShelf("A2"); // protected
 
-        Book book1 = new Book("Название", "Автор");
 
         // Book book2 = new Book("Название", "Автор", "B-010"); // package-private
         // Book book3 = new Book("Название"); // protected
